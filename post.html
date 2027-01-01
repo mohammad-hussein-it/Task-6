@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <title>Post Details</title>
+</head>
+<body>
+    <div class="post-details">
+        <h1 id="postTitle"></h1>
+        <p id="postBody"></p>
+        <div class="post-tags" id="postTags"></div>
+        <div class="post-info">
+            <div class="likes">
+                <button id="likeBtn" class="like-btn"><i class="fa-regular fa-thumbs-up"></i>
+                </button>
+                <span id="likesCount">0</span>
+            </div>
+
+                <p><i class="fa-solid fa-eye views"></i> <span id="viewsCount">0</span></p>
+            </div>
+
+            <div class="author">
+                <img id="authorImage" src="" alt="Author">
+                <span id="authorName"></span>
+            </div>
+            <div class="comments-section">
+                <h2>Comments</h2>
+                <div id="commentsContainer"></div>
+                <div class="add-comment">
+                    <h3>Add a Comment</h3>
+                    <form id="commentForm">
+                        <textarea id="commentInput" placeholder="Write your comment..." required></textarea>
+                        <button type="submit">Add Comment</button>
+                    </form>
+                </div>
+                
+            </div>
+            <div class="post-actions">
+                <button id="editBtn">Edit Post</button>
+                <button id="deleteBtn">Delete Post</button>
+            </div>
+
+    </div>
+    <div id="deleteModal" class="modal">
+        <div class="modal-content">
+            <h3>Delete Post</h3>
+            <p>Are you sure you want to delete this post?</p>
+            <button id="confirmDelete">Delete</button>
+            <button id="cancelDelete">Cancel</button>
+        </div>
+    </div>
+    <script src="./assets/js/post.js"></script>
+</body>
+</html>

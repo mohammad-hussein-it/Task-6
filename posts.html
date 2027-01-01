@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>posts</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <h1 class="logo">Mohammad Hussien</h1>
+        <a href="/add-post.html" class="add-btn">+ Add New Post</a>
+    </header>
+    <main class="container">
+        <section class="featured-section">
+            <h1>Featured Posts</h1>
+            <div class="slider" id="featuredSlider">
+                <button class="slider-btn prev-btn" id="prevBtn"> < </button>
+                <div class="slider-content" id="sliderContent">
+                
+                </div>
+                <button class="slider-btn next-btn" id="nextBtn"> > </button>
+            </div>
+            <div class="slider-dots" id="sliderDots">
+                <div class="dot active"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+
+            </div>
+
+        </section>
+        <section class="filter-section">
+            <h1>Explore Posts</h1>
+            <input type="text"id="searchInput" placeholder="Search by title or author...">
+            <div class="tags-filter" id="tagsFilter">
+
+            </div>
+        </section>
+
+        <section class="posts-section">
+            <h1>All Posts</h1>
+            <div class="posts-container" id="postsContainer">
+
+            </div>
+        </section>
+
+    </main>
+    <footer>
+    </footer>
+    <script src="./assets/js/posts.js"></script>
+</body>
+
+</html>
